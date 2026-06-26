@@ -148,7 +148,7 @@ AI-Mock-Interview/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/ai-mock-interview.git
+git clone https://github.com/pradyumna-11/AI-Powered-Mock-Interview-Platform.git
 ```
 
 ```bash
